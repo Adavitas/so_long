@@ -1,29 +1,33 @@
+<div align="center">
+
 # 🎮 So Long
 
-### A 2D game built with MiniLibX where the player must collect items and reach the exit while navigating through a maze.
+### *A 2D game built with MiniLibX where the player must collect items and reach the exit while navigating through a maze.*
 
-[![42 School](https://img.shields.io/badge/42-School-000000?style=for-the-badge&logo=42&logoColor=white)](https://42.fr/)
-[![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![42 School](https://img.shields.io/badge/School-000000?style=for-the-badge&logo=42&logoColor=white)](https://42.fr)
+[![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Norminette](https://img.shields.io/badge/Norminette-passing-success?style=for-the-badge)](https://github.com/42School/norminette)
-[![Grade](https://img.shields.io/badge/Grade-125%2F100-success?style=for-the-badge)]()
+![Grade](https://img.shields.io/badge/Grade-100%2F100-success?style=for-the-badge)
+
+</div>
 
 ---
 
 ## 📋 Table of Contents
 
-- [🎯 About](#-about)
-- [✨ Features](#-features)
-- [🎮 Game Mechanics](#-game-mechanics)
-- [🔧 Installation](#-installation)
-- [🚀 Usage](#-usage)
-- [🎯 Controls](#-controls)
-- [🗺️ Map Format](#️-map-format)
-- [📂 Project Structure](#-project-structure)
-- [⚠️ Error Handling](#️-error-handling)
-- [🛠️ Make Commands](#️-make-commands)
-- [🧪 Testing Examples](#-testing-examples)
-- [👨‍💻 Author](#-author)
-- [📝 License](#-license)
+- [About](#-about)
+- [Features](#-features)
+- [Game Mechanics](#-game-mechanics)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Controls](#-controls)
+- [Map Format](#️-map-format)
+- [Project Structure](#-project-structure)
+- [Error Handling](#️-error-handling)
+- [Make Commands](#️-make-commands)
+- [Testing Examples](#-testing-examples)
+- [Author](#-author)
+- [License](#-license)
 
 ---
 
@@ -305,9 +309,9 @@ bash test_invalid_maps.sh
 
 ## 👨‍💻 Author
 
-**Aleksandre Davitashvili (Adavitas)** - 42 Student
+**Aleksandre Davitashvili** (Adavitas) - *42 Student*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Adavitas-181717?style=for-the-badge&logo=github)](https://github.com/Adavitas)
+[![GitHub](https://img.shields.io/badge/GitHub-Adavitas-181717?style=flat&logo=github)](https://github.com/Adavitas)
 
 ---
 
@@ -315,8 +319,6 @@ bash test_invalid_maps.sh
 
 This project is part of the 42 School curriculum.
 
-This project was created as part of the 42 School common core curriculum.
-
 ---
 
-*Made with ❤️ at 42 School*
+*This project was created as part of the 42 School common core curriculum.*
